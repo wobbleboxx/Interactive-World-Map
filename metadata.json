@@ -1,0 +1,5 @@
+{
+  "name": "Interactive World Map",
+  "description": "An interactive world map where you can explore countries. Hover over a country to see its name and click to highlight it.",
+  "requestFramePermissions": []
+}
